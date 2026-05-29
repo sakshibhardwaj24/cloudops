@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CloudOpsHub - Deploy</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+    <span>☁️ CloudOpsHub</span>
+    <div>
+      <a href="dashboard.html">Dashboard</a>
+      <a href="services.html">Services</a>
+      <a href="support.html">Support</a>
+    </div>
+  </nav>
+  <div class="container">
+    <h1>Deployment Pipeline</h1>
+    <div class="pipeline">
+      <div class="step">1️⃣<span>Git Push</span></div>
+      <div class="arrow">→</div>
+      <div class="step">2️⃣<span>Jenkins Trigger</span></div>
+      <div class="arrow">→</div>
+      <div class="step">3️⃣<span>Maven Build</span></div>
+      <div class="arrow">→</div>
+      <div class="step">4️⃣<span>Docker Build</span></div>
+      <div class="arrow">→</div>
+      <div class="step">5️⃣<span>EC2 Deploy</span></div>
+    </div>
+    <p class="status">✅ Last Deployment: SUCCESS</p>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

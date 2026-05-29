@@ -1,0 +1,4 @@
+backend/cloudops-backend/target/
+*.class
+*.log
+.DS_Store
